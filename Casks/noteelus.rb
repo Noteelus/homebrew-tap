@@ -1,9 +1,9 @@
 cask "noteelus" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "1.0.255"
-  sha256 arm:   "1970955f3ab9a593e43d5bad3d8acae199289393fe7ecc69662832d4655e102d",
-         intel: "4a0a55b44636d2eec11b29aca0f2b330efca74679a5160903799b2cbf75062b0"
+  version "1.0.271"
+  sha256 arm:   "646596c6cdc244737b2df7d070c5e1d31be2ab7c12163e890d3d778fb6b6a982",
+         intel: "4d5362f19f4e2642cc4f4cccac9e0626e5d6d9337c7709bbabefb85ba4c5686e"
 
   url "https://github.com/Noteelus/noteelus.github.io/releases/download/v#{version}/Noteelus-#{version}-mac-#{arch}.pkg",
       verified: "github.com/Noteelus/noteelus.github.io/"
