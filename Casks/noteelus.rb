@@ -1,14 +1,14 @@
 cask "noteelus" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "1.0.271"
-  sha256 arm:   "646596c6cdc244737b2df7d070c5e1d31be2ab7c12163e890d3d778fb6b6a982",
-         intel: "4d5362f19f4e2642cc4f4cccac9e0626e5d6d9337c7709bbabefb85ba4c5686e"
+  version "1.0.344"
+  sha256 arm:   "102592ce1872790db8bf7c63552c41061f7ff639326b0b4537376e1fee64050e",
+         intel: "a29e8f2b5bccccc2f5cfc45572818a5f4669cd6bf54288e97d28fad404859a7c"
 
   url "https://github.com/Noteelus/noteelus.github.io/releases/download/v#{version}/Noteelus-#{version}-mac-#{arch}.pkg",
       verified: "github.com/Noteelus/noteelus.github.io/"
   name "Noteelus"
-  desc "Offline-first Markdown notes app with live math, charts, 2D/3D maps, and encrypted vaults"
+  desc "Free offline notebook with live budgets, charts, 2D/3D maps, comic reader, and locked vaults"
   homepage "https://noteelus.github.io/"
 
   livecheck do
